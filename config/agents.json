@@ -1,0 +1,70 @@
+{
+  "version": "1.0.0",
+  "agents": [
+    {
+      "id": "hermes",
+      "name": "Hermes",
+      "endpoint": "http://127.0.0.1:8642",
+      "status": "Running",
+      "capabilities": [
+        "PlatformIntegration",
+        "Memory",
+        "Scheduling"
+      ],
+      "methods": {
+        "chat": "POST /chat"
+      }
+    },
+    {
+      "id": "kimi_webbridge",
+      "name": "Kimi WebBridge",
+      "endpoint": "http://127.0.0.1:10086",
+      "status": "Running",
+      "capabilities": [
+        "BrowserAutomation",
+        "Screenshot",
+        "TabManagement"
+      ],
+      "methods": {
+        "navigate":   "POST /command",
+        "screenshot": "POST /command",
+        "list_tabs":  "POST /command"
+      }
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "endpoint": "http://127.0.0.1:11434",
+      "status": "Running",
+      "capabilities": [
+        "LocalInference"
+      ],
+      "methods": {
+        "chat": "POST /api/chat"
+      }
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "endpoint": "stdio://codex",
+      "status": "Stopped",
+      "capabilities": [
+        "CodeGeneration",
+        "CodeReview"
+      ],
+      "methods": {}
+    },
+    {
+      "id": "claude_code",
+      "name": "Claude Code",
+      "endpoint": "current_session",
+      "status": "Active",
+      "capabilities": [
+        "GeneralReasoning",
+        "TaskPlanning",
+        "CodeGeneration"
+      ],
+      "methods": {}
+    }
+  ]
+}

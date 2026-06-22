@@ -1,0 +1,32 @@
+# Build artifacts
+build/
+cmake-build-*/
+out/
+
+# Python venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor / OS noise
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local-only files
+*.log
+/tmp/
+
+# CMake user files
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+compile_commands.json
+
+# Dependency caches
+_deps/
+.cache/

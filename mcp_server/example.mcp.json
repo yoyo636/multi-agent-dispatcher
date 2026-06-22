@@ -1,0 +1,17 @@
+{
+  "_comment": "Drop this into your Claude Code config location (e.g. ~/.config/claude/mcp.json or project-local .mcp.json). The 'mcpServers' key merges with whatever else you have.",
+
+  "mcpServers": {
+    "multi-agent-dispatcher": {
+      "command": "/Users/wuyuanduo/Projects/multi-agent-dispatcher/.venv/bin/python",
+      "args": [
+        "/Users/wuyuanduo/Projects/multi-agent-dispatcher/mcp_server/dispatch_mcp_server.py"
+      ],
+      "env": {
+        "MAD_DISPATCHER":     "/Users/wuyuanduo/Projects/multi-agent-dispatcher/build/dispatcher_example",
+        "MAD_AGENTS_CONFIG":  "/Users/wuyuanduo/Projects/multi-agent-dispatcher/config/agents.json",
+        "MAD_DISPATCH_TIMEOUT": "60"
+      }
+    }
+  }
+}
